@@ -1,4 +1,4 @@
-Looking to upgrade your wardrobe with effortlessly chic and comfortable denim? Pepe Jeans India offers a versatile range of [women’s denim](https://www.pepejeans.in/women/jeans) jeans designed to elevate your everyday style. Our collection features a wide variety of fits, colors, and designs that ensure you’ll find the perfect pair to complement your unique fashion sense.
+Looking to upgrade your wardrobe with effortlessly chic and comfortable denim? Pepe Jeans India offers a versatile range of [**women’s denim**](https://www.pepejeans.in/women/jeans) jeans designed to elevate your everyday style. Our collection features a wide variety of fits, colors, and designs that ensure you’ll find the perfect pair to complement your unique fashion sense.
 
 Why Women Love Pepe Jeans India’s Denim Collection
 
@@ -32,4 +32,4 @@ For a Night Out: Go for a high-waisted pair with a cropped top and heels for an 
 
 For the Office: Choose dark-wash straight-leg jeans and pair them with a crisp button-down shirt and loafers for a smart, professional look.
 
-At Pepe Jeans India, we believe that denim is the cornerstone of every great wardrobe. With our stylish and comfortable [women’s denim](https://www.pepejeans.in/women/jeans) jeans, you’ll always feel confident and on-trend. Explore our collection today and elevate your style!
+At Pepe Jeans India, we believe that denim is the cornerstone of every great wardrobe. With our stylish and comfortable [**women’s denim**](https://www.pepejeans.in/women/jeans) jeans, you’ll always feel confident and on-trend. Explore our collection today and elevate your style!
