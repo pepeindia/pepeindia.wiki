@@ -1,4 +1,4 @@
-For men who appreciate both casual and stylish attire, Pepe Jeans India offers a diverse collection of [**jeans for men **](https://www.pepejeans.in/men/jeans)that effortlessly blend the two. Whether you’re going for a laid-back weekend vibe or a polished look for a night out, Pepe Jeans India has a pair of jeans that will elevate your outfit.
+For men who appreciate both casual and stylish attire, Pepe Jeans India offers a diverse collection of [**jeans for men**](https://www.pepejeans.in/men/jeans)that effortlessly blend the two. Whether you’re going for a laid-back weekend vibe or a polished look for a night out, Pepe Jeans India has a pair of jeans that will elevate your outfit.
 Casual Looks
 For casual days, nothing beats a pair of well-fitted jeans for men. Pepe Jeans India offers a range of styles, from relaxed to skinny fits, ensuring that you can find the perfect pair for any occasion. Pair them with a simple t-shirt and sneakers for an effortlessly cool look.
 Stylish Looks
